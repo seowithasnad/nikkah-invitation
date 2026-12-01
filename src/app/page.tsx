@@ -287,7 +287,7 @@ export default function Home() {
             <div className="hero-content">
               <span className="arabic-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span>
               <span className="eyebrow hero-eyebrow">A BLESSED BEGINNING</span>
-              <div className="hero-monogram"><span>F</span><i>&amp;</i><span>A</span><FloralMark className="monogram-flower" /></div>
+              <div className="hero-monogram"><span>R</span><i>&amp;</i><span>A</span><FloralMark className="monogram-flower" /></div>
               <h1><span>Rasla</span><i>&amp;</i><span>Asinad</span></h1>
               <p className="hero-kicker">request the honour of your presence</p>
               <span className="hero-rule"><i /></span>
@@ -392,7 +392,7 @@ export default function Home() {
             <div className="envelope-border" />
             <span className="arabic-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span>
             <span className="eyebrow">TO OUR DEAREST FAMILY &amp; FRIENDS</span>
-            <div className="envelope-monogram"><span>F</span><i>&amp;</i><span>A</span><FloralMark className="envelope-flower" /></div>
+            <div className="envelope-monogram"><span>R</span><i>&amp;</i><span>A</span><FloralMark className="envelope-flower" /></div>
             <span className="invitation-label">YOU ARE CORDIALLY INVITED</span>
             <div className="envelope-names"><span>Fathima Rasla N</span><i>&amp;</i><span>Asinad C</span></div>
             <div className="envelope-line" />

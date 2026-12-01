@@ -1,7 +1,7 @@
 export const wedding = {
   brideName: "Fathima Rasla N",
   groomName: "Asinad C",
-  initials: "F · A",
+  initials: "R · A",
   eventType: "Nikkah",
   dateISO: "2026-12-06",
   displayDate: "06 December 2026",

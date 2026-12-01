@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description,
     images: ["/images/whatsapp-preview.png"],
   },
-  icons: { icon: "/images/whatsapp-preview.png", apple: "/images/whatsapp-preview.png" },
+  icons: { icon: "/favicon.svg", apple: "/favicon.svg" },
   robots: { index: true, follow: true },
 };
 
