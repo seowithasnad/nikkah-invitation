@@ -3,7 +3,7 @@ import { wedding } from "@/data/wedding";
 import "./globals.css";
 
 const title = `${wedding.brideName} & ${wedding.groomName} | Nikkah Invitation`;
-const description = `Join us in celebrating the blessed Nikkah of ${wedding.brideName} and ${wedding.groomName} on ${wedding.displayDate}. Your presence and duas mean everything to us.`;
+const description = "Join us in celebrating the Nikkah of Fathima Rasla N & Asinad C on 06 December 2026. Your presence and duas mean so much to us. 🤍🌸";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://nikkah-invitation-taupe.vercel.app"),

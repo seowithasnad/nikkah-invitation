@@ -268,7 +268,7 @@ export default function Home() {
   };
 
   const shareInvite = async () => {
-    const shareData = { title: `${wedding.brideName} & ${wedding.groomName} | Nikkah Invitation`, text: `Join us for our Nikkah on ${wedding.displayDate}. Your presence and duas mean everything to us.`, url: window.location.href };
+    const shareData = { title: `${wedding.brideName} & ${wedding.groomName} | Nikkah Invitation`, text: `Our forever begins on ${wedding.displayDate}. We'd love to celebrate with you! 🤍🕊️✨`, url: window.location.href };
     try {
       if (navigator.share) await navigator.share(shareData);
       else { await navigator.clipboard.writeText(shareData.url); setShareMessage("Invitation link copied"); }
