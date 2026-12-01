@@ -15,15 +15,15 @@ export const metadata: Metadata = {
     title,
     description,
     siteName: title,
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: title }],
+    images: [{ url: "/images/whatsapp-preview.png", alt: title }],
   },
   twitter: {
     card: "summary_large_image",
     title,
     description,
-    images: ["/opengraph-image"],
+    images: ["/images/whatsapp-preview.png"],
   },
-  icons: { icon: "/favicon.svg", apple: "/favicon.svg" },
+  icons: { icon: "/images/whatsapp-preview.png", apple: "/images/whatsapp-preview.png" },
   robots: { index: true, follow: true },
 };
 
