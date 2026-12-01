@@ -400,7 +400,6 @@ export default function Home() {
             <button type="button" className="open-invitation" onClick={openInvitation} disabled={opening}>
               <span>{opening ? "With love & duas…" : "Tap to open invitation"}</span><Icon name="arrow" size={18} />
             </button>
-            <span className="envelope-footnote">A NIKKAH CELEBRATION</span>
           </div>
           <p className="opening-hint">A moment made more beautiful with music</p>
         </div>
