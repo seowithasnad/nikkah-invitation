@@ -6,10 +6,10 @@ const title = `${wedding.brideName} & ${wedding.groomName} | Nikkah Invitation`;
 const description = `Join us in celebrating the blessed Nikkah of ${wedding.brideName} and ${wedding.groomName} on ${wedding.displayDate}. Your presence and duas mean everything to us.`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://your-domain.vercel.app"),
+  metadataBase: new URL("https://nikkah-invitation-taupe.vercel.app"),
   title,
   description,
-  applicationName: "Fathima Rasla N & Asinad C — Nikkah Invitation",
+  applicationName: title,
   openGraph: {
     type: "website",
     title,

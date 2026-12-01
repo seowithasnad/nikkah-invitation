@@ -268,7 +268,7 @@ export default function Home() {
   };
 
   const shareInvite = async () => {
-    const shareData = { title: "Fathima Rasla N & Asinad C | Nikkah Invitation", text: `Join us for our Nikkah on ${wedding.displayDate}. Your presence and duas mean everything to us.`, url: window.location.href };
+    const shareData = { title: `${wedding.brideName} & ${wedding.groomName} | Nikkah Invitation`, text: `Join us for our Nikkah on ${wedding.displayDate}. Your presence and duas mean everything to us.`, url: window.location.href };
     try {
       if (navigator.share) await navigator.share(shareData);
       else { await navigator.clipboard.writeText(shareData.url); setShareMessage("Invitation link copied"); }
@@ -287,8 +287,8 @@ export default function Home() {
             <div className="hero-content">
               <span className="arabic-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span>
               <span className="eyebrow hero-eyebrow">A BLESSED BEGINNING</span>
-              <div className="hero-monogram"><span>F</span><i>&amp;</i><span>A</span><FloralMark className="monogram-flower" /></div>
-              <h1><span>Fathima Rasla N</span><i>&amp;</i><span>Asinad C</span></h1>
+              <div className="hero-monogram"><span>R</span><i>&amp;</i><span>A</span><FloralMark className="monogram-flower" /></div>
+              <h1><span>{wedding.brideName}</span><i>&amp;</i><span>{wedding.groomName}</span></h1>
               <p className="hero-kicker">request the honour of your presence</p>
               <span className="hero-rule"><i /></span>
               <p className="hero-event">at their <em>Nikkah</em></p>
@@ -375,13 +375,13 @@ export default function Home() {
         <section className="closing-section">
           <FloralMark className="closing-mark" />
           <span className="eyebrow">WE CAN’T WAIT TO CELEBRATE WITH YOU</span>
-          <h2>With love,<br /><em>Rasla &amp; Asinad</em></h2>
+          <h2>With love,<br /><em>{wedding.brideName} &amp; {wedding.groomName}</em></h2>
           <button type="button" className="share-button" onClick={shareInvite}><Icon name="share" size={18} /><span>SHARE OUR INVITATION</span></button>
           <p className="share-feedback" aria-live="polite">{shareMessage}</p>
         </section>
       </main>
 
-      <footer className="site-footer"><span>F · A</span><span>Made with love &amp; duas</span><a href="#home" aria-label="Return to the top">Back to top ↑</a></footer>
+      <footer className="site-footer"><span>{wedding.initials}</span><span>Made with love &amp; duas</span><a href="#home" aria-label="Return to the top">Back to top ↑</a></footer>
 
       <MusicControl audioRef={audioRef} isPlaying={isPlaying} onToggle={toggleMusic} />
 
@@ -392,7 +392,7 @@ export default function Home() {
             <div className="envelope-border" />
             <span className="arabic-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span>
             <span className="eyebrow">TO OUR DEAREST FAMILY &amp; FRIENDS</span>
-            <div className="envelope-monogram"><span>F</span><i>&amp;</i><span>A</span><FloralMark className="envelope-flower" /></div>
+            <div className="envelope-monogram"><span>R</span><i>&amp;</i><span>A</span><FloralMark className="envelope-flower" /></div>
             <span className="invitation-label">YOU ARE CORDIALLY INVITED</span>
             <div className="envelope-names"><span>{wedding.brideName}</span><i>&amp;</i><span>{wedding.groomName}</span></div>
             <div className="envelope-line" />

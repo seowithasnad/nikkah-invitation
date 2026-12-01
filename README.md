@@ -1,4 +1,4 @@
-# Fathima Rasla N & Asinad C — Nikkah Invitation
+# Rasla & Asnad — Nikkah Invitation
 
 A mobile-first, single-page Nikkah invitation built with Next.js App Router, React, TypeScript and Tailwind CSS. It includes the opening card, one persistent music player, a names-only couple introduction, scratch-to-reveal date panel, Kolkata-time countdown, venue directions, sharing controls, and a generated Open Graph image.
 
