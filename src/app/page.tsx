@@ -288,7 +288,7 @@ export default function Home() {
               <span className="arabic-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span>
               <span className="eyebrow hero-eyebrow">A BLESSED BEGINNING</span>
               <div className="hero-monogram"><span>F</span><i>&amp;</i><span>A</span><FloralMark className="monogram-flower" /></div>
-              <h1><span>{wedding.brideName}</span><i>&amp;</i><span>{wedding.groomName}</span></h1>
+              <h1><span>Rasla</span><i>&amp;</i><span>Asinad</span></h1>
               <p className="hero-kicker">request the honour of your presence</p>
               <span className="hero-rule"><i /></span>
               <p className="hero-event">at their <em>Nikkah</em></p>
