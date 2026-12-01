@@ -392,9 +392,9 @@ export default function Home() {
             <div className="envelope-border" />
             <span className="arabic-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span>
             <span className="eyebrow">TO OUR DEAREST FAMILY &amp; FRIENDS</span>
-            <div className="envelope-monogram"><span>R</span><i>&amp;</i><span>A</span><FloralMark className="envelope-flower" /></div>
+            <div className="envelope-monogram"><span>F</span><i>&amp;</i><span>A</span><FloralMark className="envelope-flower" /></div>
             <span className="invitation-label">YOU ARE CORDIALLY INVITED</span>
-            <div className="envelope-names"><span>{wedding.brideName}</span><i>&amp;</i><span>{wedding.groomName}</span></div>
+            <div className="envelope-names"><span>Fathima Rasla N</span><i>&amp;</i><span>Asinad C</span></div>
             <div className="envelope-line" />
             <span className="envelope-date">{wedding.displayDateCaps}</span>
             <button type="button" className="open-invitation" onClick={openInvitation} disabled={opening}>
