@@ -325,7 +325,7 @@ export default function Home() {
                 <h3>{wedding.groomName}</h3>
               </div>
             </div>
-            <p className="dua-line"><span>“</span> Two families, one beautiful beginning. <span>”</span></p>
+            <p className="dua-line"><span>“</span> Our Forever Begins <span>”</span></p>
           </RevealOnScroll>
         </section>
 
