@@ -375,7 +375,7 @@ export default function Home() {
         <section className="closing-section">
           <FloralMark className="closing-mark" />
           <span className="eyebrow">WE CAN’T WAIT TO CELEBRATE WITH YOU</span>
-          <h2>With love,<br /><em>Fathima &amp; Asinad</em></h2>
+          <h2>With love,<br /><em>Rasla &amp; Asinad</em></h2>
           <button type="button" className="share-button" onClick={shareInvite}><Icon name="share" size={18} /><span>SHARE OUR INVITATION</span></button>
           <p className="share-feedback" aria-live="polite">{shareMessage}</p>
         </section>
