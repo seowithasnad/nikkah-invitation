@@ -358,7 +358,7 @@ export default function Home() {
             <div className="venue-ornament"><FloralMark className="venue-mark" /><span className="venue-emerald-dot" /></div>
             <div className="section-heading venue-heading">
               <span className="eyebrow">WE WOULD BE HONOURED</span>
-              <h2>Join us for<br /><em>our Nikkah.</em></h2>
+              <h2>Be Part of<br /><em>Our Beautiful Beginning</em></h2>
             </div>
             <div className="venue-card">
               <Icon name="pin" size={23} />
