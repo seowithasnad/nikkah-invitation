@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import { wedding } from "@/data/wedding";
 
 type IconName = "pause" | "play" | "arrow" | "pin" | "share";
@@ -315,13 +316,13 @@ export default function Home() {
             <div className="couple-grid">
               <div className="couple-card bride-card">
                 <span className="couple-role">THE BRIDE</span>
-                <span className="couple-initial" aria-hidden="true">F</span>
+                <Image src="/images/bride.jpg" alt="Bride holding a bouquet" width={735} height={1104} className="couple-photo bride-photo" />
                 <h3>{wedding.brideName}</h3>
               </div>
               <span className="couple-ampersand" aria-hidden="true">&amp;</span>
               <div className="couple-card groom-card">
                 <span className="couple-role">THE GROOM</span>
-                <span className="couple-initial" aria-hidden="true">A</span>
+                <Image src="/images/groom.jpg" alt="Groom wearing a suit and watch" width={735} height={1104} className="couple-photo groom-photo" />
                 <h3>{wedding.groomName}</h3>
               </div>
             </div>

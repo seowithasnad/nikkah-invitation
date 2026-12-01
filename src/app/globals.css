@@ -74,7 +74,9 @@ a { color: inherit; text-decoration: none; }
 .couple-card::before { content: ""; position: absolute; inset: 8px; border: 1px solid rgba(198,161,91,.36); pointer-events: none; }
 .couple-card h3 { margin: 16px 0 0; font: 400 clamp(25px, 3vw, 35px)/1.2 var(--serif); }
 .couple-role { display: block; color: var(--fuchsia); font-size: 9px; letter-spacing: .25em; }
-.couple-initial { width: 64px; height: 64px; display: grid; place-items: center; margin-top: 19px; border: 1px solid var(--gold); border-radius: 50%; background: var(--black); color: var(--champagne); font: 30px var(--serif); }
+.couple-photo { display: block; width: 116px; height: 116px; margin-top: 19px; border: 1px solid var(--gold); object-fit: cover; box-shadow: 0 5px 18px rgba(23,23,25,.16); }
+.bride-photo { object-position: 50% 52%; }
+.groom-photo { object-position: 50% 42%; }
 .couple-ampersand { position: absolute; z-index: 2; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 55px; height: 55px; display: grid; place-items: center; border: 1px solid var(--gold); border-radius: 50%; background: var(--ivory); color: var(--fuchsia); font: 25px var(--serif); }
 .dua-line { margin: 48px 0 0; text-align: center; color: #726456; font: italic 19px var(--serif); }
 .dua-line span { color: var(--gold); font-size: 29px; vertical-align: -3px; }
@@ -209,7 +211,7 @@ a { color: inherit; text-decoration: none; }
   .couple-card { min-height: 225px; padding: 24px 10px; }
   .couple-card h3 { font-size: clamp(19px, 5vw, 28px); }
   .couple-role { font-size: 8px; }
-  .couple-initial { width: 54px; height: 54px; margin-top: 16px; font-size: 25px; }
+  .couple-photo { width: 94px; height: 94px; margin-top: 16px; }
   .couple-ampersand { width: 43px; height: 43px; font-size: 20px; }
   .dua-line { margin-top: 48px; font-size: 17px; }
   .message-band { padding: 75px 25px 80px; }
